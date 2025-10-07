@@ -1,0 +1,26 @@
+Exercício 1: https://colab.research.google.com/drive/1oqkmPT4TvpQVK8Kbzz9YmDe_VkeSLIby?authuser=2
+
+Exercício 2: https://colab.research.google.com/drive/18dkXkTHrX7BNQmwR6aye6pwOJ9irMX7O?authuser=2
+
+Exercício 3: https://colab.research.google.com/drive/1EgU8jtOMwky1GVlcWuJ7Ae7tRGnToaNi?authuser=2#scrollTo=4CLuArbD-eY1
+
+Exercício 4: O dilema entre bias (viés) e variância é fundamental em Machine Learning, pois representa o desafio de equilibrar a simplicidade e a complexidade de um modelo para garantir boa capacidade de generalização. O bias refere-se ao erro sistemático causado por suposições simplificadas do modelo, enquanto a variância indica o quanto o modelo é sensível às variações dos dados de treinamento. O trade-off entre esses dois aspectos está diretamente relacionado aos fenômenos de underfitting e overfitting: modelos com alto bias e baixa variância tendem a sofrer underfitting, pois não capturam os padrões dos dados, enquanto modelos com baixa bias e alta variância são propensos ao overfitting, ajustando-se demais aos dados de treino e falhando em generalizar para novos exemplos. Portanto, encontrar o equilíbrio ideal entre bias e variância é essencial para construir modelos eficazes e robustos em Inteligência Artificial.
+
+Exercício 5: 
+- a. Sobre o uso de mais variáveis de entrada
+A afirmação não é verdadeira. Incluir mais variáveis de entrada nem sempre melhora a qualidade do modelo; pode até prejudicar, especialmente se as variáveis forem irrelevantes ou redundantes. Isso pode aumentar a complexidade do modelo, levando ao fenômeno conhecido como "maldição da dimensionalidade", dificultando o aprendizado e a generalização. O ideal é selecionar apenas as variáveis realmente relevantes para o problema.
+
+- b. Sobre aumentar o número de amostras
+A afirmação é geralmente verdadeira, mas com ressalvas. Ter mais amostras costuma ajudar o modelo a aprender melhor e generalizar, reduzindo o risco de overfitting. No entanto, a qualidade dos dados é fundamental: se as amostras forem de baixa qualidade, com muitos erros ou vieses, o aumento da quantidade pode não trazer benefícios e até prejudicar o desempenho do modelo.
+
+- c. Sobre manipulações simples na base de dados
+A afirmação é verdadeira. Melhorias como limpeza de dados, tratamento de valores ausentes e conversão de variáveis podem ter grande impacto nos resultados, muitas vezes superando o ganho obtido apenas trocando ou ajustando algoritmos. Um bom pré-processamento pode facilitar o trabalho do modelo e aumentar sua precisão, mesmo sem alterar a técnica de aprendizado utilizada.
+
+Exercício 6: 
+- a. Por que o gerente não ficou empolgado?
+O gerente não se animou porque a acurácia de 99% pode ser enganosa em problemas com classes desbalanceadas, como a detecção de defeitos raros. O modelo pode simplesmente estar classificando quase todas as peças como "sem defeito" e ainda assim alcançar alta acurácia, sem identificar corretamente os poucos casos de defeito, o que não é útil para a empresa.
+
+- b. O que o funcionário poderia fazer?
+Para confirmar se o método é adequado, o funcionário deve usar métricas mais apropriadas para dados desbalanceados, como precisão, recall, F1-score ou analisar a matriz de confusão. Além disso, pode aplicar técnicas como validação cruzada e ajustar o modelo para melhorar a detecção dos casos raros, garantindo que o modelo realmente identifique os defeitos e não apenas a classe majoritária.
+
+Exercício 7: Quando uma amostra possui variáveis faltantes, uma árvore de decisão ou de regressão pode lidar com essa situação de diferentes formas. Uma abordagem comum é ignorar os valores ausentes durante a avaliação, seguindo apenas os ramos da árvore que não dependem da variável faltante naquele momento. Outra estratégia é imputar os valores faltantes, ou seja, preencher os dados ausentes com estimativas, como a média, mediana ou valores mais frequentes, antes de usar a árvore. Alguns algoritmos de árvore, como o CART, utilizam divisões "substitutas" (surrogate splits), que permitem que a árvore tome decisões baseadas em outras variáveis disponíveis quando uma variável está ausente. Assim, mesmo com dados incompletos, é possível avaliar a amostra sem necessariamente descartar informações importantes, mantendo a flexibilidade e a capacidade preditiva do modelo.
