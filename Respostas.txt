@@ -1,6 +1,6 @@
 Exercício 1: https://colab.research.google.com/drive/1oqkmPT4TvpQVK8Kbzz9YmDe_VkeSLIby?authuser=2
 
-Exercício 2: https://colab.research.google.com/drive/18dkXkTHrX7BNQmwR6aye6pwOJ9irMX7O?authuser=2
+Exercício 2: https://colab.research.google.com/drive/1nU9hJOBTEgU1kZJjMY1MLAEBwS27QrEC
 
 Exercício 3: https://colab.research.google.com/drive/1EgU8jtOMwky1GVlcWuJ7Ae7tRGnToaNi?authuser=2#scrollTo=4CLuArbD-eY1
 
